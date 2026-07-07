@@ -16,9 +16,9 @@
 ```dart
 class Exerti extends Developer {
   final String role = 'Flutter Developer';
-  final List<String> platforms = ['iOS', 'Android', 'Web', 'macOS', 'Windows'];
+  final List<String> platforms = ['iOS', 'Android',];
   final List<String> skills = [
-    'Flutter', 'Dart', 'Firebase', 'Supabase',
+    'Flutter', 'Dart', 
     'BLoC', 'Riverpod', 'Git', 'Figma'
   ];
   final String motto = 'Code is like a widget tree — keep it clean and composable. 🌳';
@@ -42,85 +42,16 @@ class Exerti extends Developer {
 ![Riverpod](https://img.shields.io/badge/Riverpod-4EA94B?style=for-the-badge&logo=riverpod&logoColor=white)
 ![Provider](https://img.shields.io/badge/Provider-FF6B6B?style=for-the-badge)
 
-<!-- Backend -->
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
-
-<!-- Tools -->
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
 <!-- Platforms -->
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Web](https://img.shields.io/badge/Web-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
 </div>
 
 ---
 
-## 📊 GitHub Stats
 
-<div align="center">
 
-| | |
-|:---:|:---:|
-| ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=exerti&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=02569B&icon_color=02569B&text_color=FFFFFF) | ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=exerti&layout=compact&hide_border=true&bg_color=0D1117&title_color=02569B&text_color=FFFFFF&langs_count=8) |
 
-</div>
-
-<div align="center">
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=exerti&theme=radical&hide_border=true&background=0D1117&stroke=02569B&ring=02569B&fire=FF6B6B&currStreakLabel=FFFFFF)
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=exerti&theme=radical&no-frame=true&row=1&column=6)
-
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=exerti&bg_color=0D1117&color=02569B&line=02569B&point=FFFFFF&area=true&hide_border=true)
-
-</div>
-
----
-
-## ✍️ Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
-
----
-
-## 📫 Connect with Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/exerti)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/exerti)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/exerti)
-[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white)](https://dev.to/exerti)
-[![Pub.dev](https://img.shields.io/badge/Pub.dev-0175C2?style=for-the-badge&logo=dart&logoColor=white)](https://pub.dev/publishers?q=exerti)
-
-</div>
 
 ---
 
